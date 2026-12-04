@@ -91,3 +91,5 @@ Sending a blank or overly short prompt automatically triggers centralized valida
 - [ ] **Phase 1 (Lesson 2):** PostgreSQL persistence with Spring Data JPA & Hibernate
 - [ ] **Phase 2:** Spring Security + JWT Authentication
 - [ ] **Phase 3:** Retrieval-Augmented Generation (RAG) with PostgreSQL `pgvector`
+
+- [x] Phase 1 (Lesson 2): PostgreSQL persistence with Spring Data JPA & Hibernate

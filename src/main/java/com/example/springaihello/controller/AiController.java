@@ -5,10 +5,9 @@ import com.example.springaihello.dto.AskResponse;
 import com.example.springaihello.service.AiAssistantService;
 import jakarta.validation.Valid;
 import org.springframework.http.ResponseEntity;
-import org.springframework.web.bind.annotation.PostMapping;
-import org.springframework.web.bind.annotation.RequestBody;
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.*;
+
+import java.util.List;
 
 @RestController
 @RequestMapping("/api/v1/ai")
@@ -25,4 +24,9 @@ public class AiController {
         AskResponse response = aiService.generateAnswer(request);
         return ResponseEntity.ok(response);
     }
+    @GetMapping("/history")
+    public ResponseEntity<List<AskResponse>> getHistory(@RequestParam(required = false) String topic) {
+        return ResponseEntity.ok(aiService.getHistory(topic));
+    }
+
 }
