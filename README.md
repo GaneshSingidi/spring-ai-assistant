@@ -95,3 +95,4 @@ POST
 	/api/v1/kb/ingest	ROLE_ADMIN	Chunk, embed (768d), and store documents in pgvector
 GET
 	/api/v1/kb/ask?question=...	Authenticated	Semantic vector search + structured GroundedAnswer JSON
+Check off Lesson 5 and Lesson 6 at the bottom of your README.md and add docker compose up --build -d under Quick Start.
